@@ -83,7 +83,7 @@ class Test_Kayzart_Ai_Client_OpenAI extends WP_UnitTestCase {
 					'headers'  => array(),
 					'body'     => wp_json_encode(
 						array(
-							'model'  => 'gpt-6-sol-2026-09-01',
+							'model'  => 'gpt-6.2-sol',
 							'output' => array(
 								$reasoning_item,
 								array(
@@ -136,7 +136,7 @@ class Test_Kayzart_Ai_Client_OpenAI extends WP_UnitTestCase {
 		$this->assertSame( Ai_Client_OpenAI::ENDPOINT, $captured['url'] );
 		$this->assertSame( 'Bearer sk-test-secret', $captured['args']['headers']['Authorization'] );
 		$body = json_decode( $captured['args']['body'], true );
-		$this->assertSame( 'gpt-6-sol', $body['model'] );
+		$this->assertSame( 'gpt-6.2-sol', $body['model'] );
 		$this->assertArrayNotHasKey( 'store', $body );
 		$this->assertArrayNotHasKey( 'reasoning', $body );
 		$this->assertSame( 'function_call_output', $body['input'][2]['type'] );

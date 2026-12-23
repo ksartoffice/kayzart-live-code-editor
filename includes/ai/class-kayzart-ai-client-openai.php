@@ -19,7 +19,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 /** Provider adapter backed by the WordPress HTTP API. */
 class Ai_Client_OpenAI implements Ai_Client_Interface {
 	const ENDPOINT = 'https://api.openai.com/v1/responses';
-	const MODEL    = 'gpt-6-sol';
+	const MODEL    = 'gpt-6.2-sol';
 
 	/**
 	 * Resolve the model sent to the Responses API.

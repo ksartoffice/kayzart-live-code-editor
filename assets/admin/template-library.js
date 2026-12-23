@@ -20,8 +20,6 @@
 
     function select(next) {
       mode = next;
-      var createPage = panel.closest('.kayzart-create-page');
-      if (createPage) createPage.classList.toggle('is-template-start', mode === 'template');
       panel.hidden = mode !== 'template';
       editorForm.hidden = mode === 'template';
       methods.querySelectorAll('[data-kayzart-start]').forEach(function (button) {

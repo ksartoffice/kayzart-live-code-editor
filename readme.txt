@@ -149,6 +149,7 @@ No usage data is sent automatically. Kayzart includes an optional administrator 
 = 3.5.4 =
 * Change: Direct OpenAI editing (WordPress 5.9–6.9) now uses gpt-6.2-sol, the newer OpenAI Sol model, at the same price as gpt-6-sol.
 * Improve: Tested with WordPress 7.2.
+* Fix: Add new keeps the same width on every tab, so choosing From a template no longer shifts the page sideways.
 
 = 3.5.3 =
 * Improve: Update TailwindPHP to v1.8.4.1.

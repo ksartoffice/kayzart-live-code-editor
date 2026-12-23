@@ -5,7 +5,7 @@
  * Description: Build landing pages with AI inside WordPress — bring your own AI key. Real HTML/CSS you can edit live. No drag-and-drop, no builder lock-in.
  * Version: 3.5.4
  * Requires at least: 5.9
- * Tested up to: 7.1
+ * Tested up to: 7.2
  * Requires PHP: 7.4
  * Author: K's Art Office
  * License: GPL-2.0-or-later
